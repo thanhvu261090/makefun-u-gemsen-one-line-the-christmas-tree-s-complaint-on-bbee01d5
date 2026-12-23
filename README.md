@@ -4,6 +4,12 @@
 
 # Merry Christmas to Everyone Who Slept
 
-One line from the Christmas tree on Christmas morning: crooked star, falling ornament, empty water bowl, screaming kids at 6 a.m.
+A one-line complaint from the Christmas tree on Christmas morning: it held the crooked star, lights, and a falling ornament all night, its water is still empty, and now the kids are screaming at 6 a.m.
 
-Run `python3 main.py` (Python standard library only); it writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`) and prints it.
+## Run
+
+```sh
+python3 main.py
+```
+
+Python standard library only. The program writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and prints it.
